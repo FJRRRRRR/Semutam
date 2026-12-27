@@ -1,0 +1,10 @@
+[
+  { "id": "mulut", "name": "Mulut sarang", "at": [-11, 107], "n": 2, "food": "roti", "cost": 1 },
+  { "id": "pasir", "name": "Zona pasir", "at": [30, 119], "n": 2, "food": "gula", "cost": 1, "skill": "gali", "note": "Penggali: terowongan sekarang muat barang sedang" },
+  { "id": "semanggi", "name": "Rumput semanggi", "at": [-40, 70], "n": 3, "food": "roti", "cost": 2 },
+  { "id": "batu", "name": "Taman batu", "at": [-74, 10], "n": 3, "free": "jaring" },
+  { "id": "kolam", "name": "Tepi kolam", "at": [70, 62], "n": 3, "free": "hanyut" },
+  { "id": "merah", "name": "Dekat sarang semut merah", "at": [110, 76], "n": 3, "food": "gula", "cost": 2 },
+  { "id": "teras", "name": "Teras", "at": [-50, -36], "n": 3, "food": "biskuit", "cost": 2, "skill": "intai", "note": "Pengintai: insting menangkap bahaya dari lebih jauh" },
+  { "id": "lemari", "name": "Bawah lemari dapur", "at": [-45, -98], "n": 3, "food": "roti", "cost": 2 }
+]

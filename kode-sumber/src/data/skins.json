@@ -1,0 +1,8 @@
+[
+  { "id": "kilat", "name": "Si Kilat", "acc": "Ikat kepala merah dan syal", "plus": "Kecil dan paling lincah", "minus": "Tenaga angkat kecil", "scale": 0.84, "speed": 1.24, "lift": 0.5, "pocket": 10, "stat": [5, 1, 3] },
+  { "id": "badak", "name": "Si Badak", "acc": "Helm proyek dari tutup botol", "plus": "Tenaganya setara 2 semut", "minus": "Lambat", "scale": 1.28, "speed": 0.84, "lift": 2, "pocket": 10, "push": 1.35, "stat": [2, 5, 2] },
+  { "id": "mandor", "name": "Si Mandor", "acc": "Topi caping dan peluit", "plus": "Cukup 1 makanan untuk mengajak satu kelompok", "minus": "Kemampuan lain biasa saja", "scale": 1, "speed": 1, "lift": 1, "pocket": 10, "cheap": true, "stat": [3, 3, 3] },
+  { "id": "ninja", "name": "Si Ninja", "acc": "Topeng dan tusuk gigi di punggung", "plus": "Sulit terlihat musuh", "minus": "Kantong pipi hanya muat 7", "scale": 0.95, "speed": 1.06, "lift": 1, "pocket": 7, "stealth": 0.58, "sneak": true, "stat": [4, 3, 5] },
+  { "id": "koki", "name": "Si Koki", "acc": "Topi koki", "plus": "Mencium makanan dari jauh", "minus": "Aromanya memancing semut merah", "scale": 1.05, "speed": 0.98, "lift": 1, "pocket": 10, "smell": true, "stat": [3, 3, 2] },
+  { "id": "pilot", "name": "Si Pilot", "acc": "Kacamata terbang dan sayap daun", "plus": "Bisa melayang sebentar", "minus": "Tidak bisa melayang sambil membawa barang", "scale": 0.97, "speed": 1.04, "lift": 1, "pocket": 10, "glide": true, "stat": [4, 3, 3] }
+]

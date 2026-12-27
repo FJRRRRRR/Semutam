@@ -1,0 +1,20 @@
+{
+  "name": "semutam",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "test": "node tests/sim.mjs && node tests/hazards.mjs"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "^6.0.0",
+    "@fontsource/nunito": "^6.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
